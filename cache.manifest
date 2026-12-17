@@ -1,0 +1,12 @@
+CACHE MANIFEST
+# KIMO-GAMING-OVERLAY-RAISED-V4
+
+CACHE:
+index.html
+style.css
+img.jpg
+btc.jpg
+eth.jpg
+
+NETWORK:
+*
